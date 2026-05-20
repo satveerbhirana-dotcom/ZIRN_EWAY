@@ -1,0 +1,4 @@
+@EndUserText.label: 'Eway Bill Documents Sd'
+define service Zsd_eway_docs {
+  expose ZEWAY_BILL_DOCUMENTS as EwayBill;
+}

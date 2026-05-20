@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_MaterialDescription_S'
+define service ZUI_MATERIALDESCRIPTION {
+  expose ZI_MATERIALDESCRIPTION_S as MaterialDescriptAll;
+  expose ZI_MATERIALDESCRIPTION as MaterialDescription;
+}

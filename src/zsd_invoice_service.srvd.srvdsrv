@@ -1,0 +1,11 @@
+@EndUserText.label: 'Invoice Service'
+define service ZSD_INVOICE_SERVICE {
+  expose zsd_invoice_service;
+  expose zfi_invoice_data      as ZFI_INVOICE_SERVICE;
+  expose ZFI_INVOICE_GENERATED;
+  expose ZFIDOCUMENT_F4;
+  expose ZPROFITCENTER_F4;
+  expose ZBILLINGDOC_F4;
+  expose ZSALES_ORGNISATION_F4 as SalesOrganisation;
+  expose I_StorageLocation     as StorageLocation;
+}

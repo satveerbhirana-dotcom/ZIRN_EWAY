@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_ZirnUnitOfMeasureTm_S'
+define service ZUI_ZIRNUNITOFMEASURETM {
+  expose ZI_ZIRNUNITOFMEASURETM_S as ZirnUnitOfMeasurAll;
+  expose ZI_ZIRNUNITOFMEASURETM as ZirnUnitOfMeasureTm;
+}

@@ -1,0 +1,59 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'EinvoiceBusinessPla', 
+    typeNamePlural: 'EinvoiceBusinessPlas', 
+    title: {
+      type: #STANDARD, 
+      label: 'EInvoice Business Place TMG', 
+      value: 'Businessplace'
+    }
+  }
+}
+annotate view ZI_EinvoiceBusinessPla with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_EinvoiceBusinessPla', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'EInvoice Business Place TMG', 
+    position: 1 
+  } ]
+  Businessplace;
+  
+  @UI.identification: [ {
+    position: 2 , 
+    label: 'Businessplacedes'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 , 
+    label: 'Businessplacedes'
+  } ]
+  Businessplacedes;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'Legalname'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'Legalname'
+  } ]
+  Legalname;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'Tradename'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'Tradename'
+  } ]
+  Tradename;
+}

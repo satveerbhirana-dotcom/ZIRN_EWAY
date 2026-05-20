@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_IrnConditionTable_S'
+define service ZUI_IRNCONDITIONTABLE {
+  expose ZI_IRNCONDITIONTABLE_S as IrnConditionTablAll;
+  expose ZI_IRNCONDITIONTABLE as IrnConditionTable;
+}

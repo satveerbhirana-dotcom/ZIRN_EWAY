@@ -1,0 +1,113 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'IrnConditionTable', 
+    typeNamePlural: 'IrnConditionTables', 
+    title: {
+      type: #STANDARD, 
+      label: 'IRN Condition Table', 
+      value: 'Sr'
+    }
+  }
+}
+annotate view ZI_IrnConditionTable with
+{
+  @UI.identification: [ {
+    position: 1 , 
+    label: 'Sr'
+  } ]
+  @UI.lineItem: [ {
+    position: 1 , 
+    label: 'Sr'
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_IrnConditionTable', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'IRN Condition Table', 
+    position: 1 
+  } ]
+  Sr;
+  
+  @UI.identification: [ {
+    position: 2 
+  } ]
+  @UI.lineItem: [ {
+    position: 2 
+  } ]
+  Proce;
+  
+  @UI.identification: [ {
+    position: 3 
+  } ]
+  @UI.lineItem: [ {
+    position: 3 
+  } ]
+  UnitPrice;
+  
+  @UI.identification: [ {
+    position: 4 
+  } ]
+  @UI.lineItem: [ {
+    position: 4 
+  } ]
+  Discount;
+  
+  @UI.identification: [ {
+    position: 5 
+  } ]
+  @UI.lineItem: [ {
+    position: 5 
+  } ]
+  NetValue;
+  
+  @UI.identification: [ {
+    position: 6 
+  } ]
+  @UI.lineItem: [ {
+    position: 6 
+  } ]
+  Igst;
+  
+  @UI.identification: [ {
+    position: 7 
+  } ]
+  @UI.lineItem: [ {
+    position: 7 
+  } ]
+  Cgst;
+  
+  @UI.identification: [ {
+    position: 8 
+  } ]
+  @UI.lineItem: [ {
+    position: 8 
+  } ]
+  Sgst;
+  
+  @UI.identification: [ {
+    position: 9 
+  } ]
+  @UI.lineItem: [ {
+    position: 9 
+  } ]
+  Ugst;
+  
+  @UI.identification: [ {
+    position: 10 
+  } ]
+  @UI.lineItem: [ {
+    position: 10 
+  } ]
+  Tcs;
+  
+  @UI.identification: [ {
+    position: 11 
+  } ]
+  Other;
+  
+  @UI.identification: [ {
+    position: 12 
+  } ]
+  RoundingOff;
+}

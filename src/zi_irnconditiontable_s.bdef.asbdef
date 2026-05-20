@@ -1,0 +1,86 @@
+managed with additional save implementation in class ZBP_I_IRNCONDITIONTABLE_S unique;
+strict;
+with draft;
+define behavior for ZI_IrnConditionTable_S alias IrnConditionTablAll
+draft table ZSD_CONDTYP_D_S
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master( global )
+{
+  field ( readonly )
+   SingletonID;
+
+  field ( features : instance )
+   TransportRequestID;
+
+  field ( notrigger )
+   SingletonID,
+   LastChangedAtMax;
+
+
+  update;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit with additional implementation;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+  action ( features : instance ) SelectCustomizingTransptReq parameter D_SelectCustomizingTransptReqP result [1] $self;
+
+  association _IrnConditionTable { create ( features : instance ); with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT { create; update; }
+
+  side effects {
+    action SelectCustomizingTransptReq affects $self;
+  }
+
+}
+
+define behavior for ZI_IrnConditionTable alias IrnConditionTable ##UNMAPPED_FIELD
+persistent table ZSD_CONDTYPE_TAB
+draft table ZSD_CONDTYPE__D
+lock dependent by _IrnConditionTablAll
+authorization dependent by _IrnConditionTablAll
+{
+  field ( mandatory : create )
+   Sr,
+   Proce;
+
+  field ( readonly )
+   SingletonID;
+
+  field ( readonly : update )
+   Sr,
+   Proce;
+
+  field ( notrigger )
+   SingletonID;
+
+
+  update( features : global );
+  delete( features : global );
+
+  mapping for ZSD_CONDTYPE_TAB
+  {
+    Sr = SR;
+    Proce = PROCE;
+    UnitPrice = UNIT_PRICE;
+    Discount = DISCOUNT;
+    NetValue = NET_VALUE;
+    Igst = IGST;
+    Cgst = CGST;
+    Sgst = SGST;
+    Ugst = UGST;
+    Tcs = TCS;
+    Other = OTHER;
+    RoundingOff = ROUNDING_OFF;
+  }
+
+  association _IrnConditionTablAll { with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT { create; update; delete; }
+
+}

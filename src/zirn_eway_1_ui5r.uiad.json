@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "ZSDMEINV"
+  },
+  "ui5AppDetails": {
+    "appId": "zsdmultipleinvoice"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_80A6D75378B52598172D1C4C3E3CBA3062851A18_TM",
+    "semanticObject": "ZIRN_EWAY_1",
+    "action": "ModulePool",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_80A6D75378B52598172D1C4C3E3CBA3062851A18_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "ZSDMEINV",
+        "subtitle": "Multiple IRN, E-way Bill Invoice"
+      }
+    }
+  ]
+}

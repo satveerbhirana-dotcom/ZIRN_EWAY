@@ -1,0 +1,45 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'ZirnUnitOfMeasureTm', 
+    typeNamePlural: 'ZirnUnitOfMeasureTms', 
+    title: {
+      type: #STANDARD, 
+      label: 'ZIRN Unit of Measure TMG', 
+      value: 'Unit'
+    }
+  }
+}
+annotate view ZI_ZirnUnitOfMeasureTm with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasure', 
+      element: 'UnitOfMeasure'
+    }
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_ZirnUnitOfMeasureTm', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'ZIRN Unit of Measure TMG', 
+    position: 1 
+  } ]
+  Unit;
+  
+  @UI.identification: [ {
+    position: 2 , 
+    label: 'IRN Unit of Measure'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 , 
+    label: 'IRN Unit of Measure'
+  } ]
+  IrnUnit;
+}

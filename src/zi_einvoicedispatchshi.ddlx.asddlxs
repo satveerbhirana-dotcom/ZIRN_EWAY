@@ -1,0 +1,89 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'EinvoiceDispatchShi', 
+    typeNamePlural: 'EinvoiceDispatchShis', 
+    title: {
+      type: #STANDARD, 
+      label: 'Einvoice Dispatch Shipping Point TMG-SD', 
+      value: 'Businessplace'
+    }
+  }
+}
+annotate view ZI_EinvoiceDispatchShi with
+{
+  @UI.identification: [ {
+    position: 1 ,label: 'Plant'
+  } ]
+  @UI.lineItem: [ {
+    position: 1 , label: 'Plant'
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_EinvoiceDispatchShi', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'Einvoice Dispatch Shipping Point TMG-SD', 
+    position: 1 
+  } ]
+  Businessplace;
+  
+  @UI.identification: [ {
+    position: 2 , 
+    label: 'Name'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 , 
+    label: 'Name'
+  } ]
+  Name;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'Address'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'Address'
+  } ]
+  Address;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'City'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'City'
+  } ]
+  City;
+  
+  @UI.identification: [ {
+    position: 5 , 
+    label: 'Pincode'
+  } ]
+  @UI.lineItem: [ {
+    position: 5 , 
+    label: 'Pincode'
+  } ]
+  Pincode;
+  
+  @UI.identification: [ {
+    position: 6 , 
+    label: 'Statecode'
+  } ]
+  @UI.lineItem: [ {
+    position: 6 , 
+    label: 'Statecode'
+  } ]
+  Statecode;
+  
+  @UI.identification: [ {
+    position: 7 , 
+    label: 'Gstin'
+  } ]
+  @UI.lineItem: [ {
+    position: 7 , 
+    label: 'Gstin'
+  } ]
+  Gstin;
+}

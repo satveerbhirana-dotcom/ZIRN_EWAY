@@ -1,0 +1,78 @@
+managed with additional save implementation in class ZBP_I_EINVOICEPORTMASTERT_S unique;
+strict;
+with draft;
+define behavior for ZI_EInvoicePortMasterT_S alias EInvoicePortMastAll
+draft table ZEINV_REGIO_D_S
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master( global )
+{
+  field ( readonly )
+   SingletonID;
+
+  field ( features : instance )
+   TransportRequestID;
+
+  field ( notrigger )
+   SingletonID,
+   LastChangedAtMax;
+
+
+  update;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit with additional implementation;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare;
+  action ( features : instance ) SelectCustomizingTransptReq parameter D_SelectCustomizingTransptReqP result [1] $self;
+
+  association _EInvoicePortMasterT { create ( features : instance ); with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT { create; update; }
+
+  side effects {
+    action SelectCustomizingTransptReq affects $self;
+  }
+
+}
+
+define behavior for ZI_EInvoicePortMasterT alias EInvoicePortMasterT ##UNMAPPED_FIELD
+persistent table ZEINV_REGION
+draft table ZEINV_REGION_D
+lock dependent by _EInvoicePortMastAll
+authorization dependent by _EInvoicePortMastAll
+{
+  field ( mandatory : create )
+   Portcode;
+
+  field ( readonly )
+   SingletonID;
+
+  field ( readonly : update )
+   Portcode;
+
+  field ( notrigger )
+   SingletonID;
+
+
+  update( features : global );
+  delete( features : global );
+
+  mapping for ZEINV_REGION
+  {
+    Portcode = PORTCODE;
+    Prtnm = PRTNM;
+    Country = COUNTRY;
+    Portpin = PORTPIN;
+    Portcity = PORTCITY;
+    Portstate = PORTSTATE;
+  }
+
+  association _EInvoicePortMastAll { with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT { create; update; delete; }
+
+}

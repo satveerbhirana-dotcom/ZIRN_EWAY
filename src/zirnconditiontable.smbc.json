@@ -1,0 +1,37 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Maintain IRN Condition Table",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "ZUI_IRNCONDITIONTABLE_O4",
+    "serviceName": "ZUI_IRNCONDITIONTABLE_O4",
+    "serviceVersion": "0001",
+    "rootEntitySet": "IrnConditionTablAll",
+    "name": "EInvoice IRN Condition Table",
+    "transportObject": "",
+    "configurationGroup": "",
+    "skipRootEntity": true,
+    "enableFileUpload": false
+  },
+  "appConfiguration": {
+    "listReport": {},
+    "objectPages": [
+      {
+        "entitySet": "IrnConditionTablAll",
+        "variantManagement": "control",
+        "showTransportSelectionStrip": true
+      }
+    ],
+    "tableSettings": [
+      {
+        "entitySet": "IrnConditionTable",
+        "selectAll": true,
+        "rowCountMode": "auto",
+        "frozenColumnCount": 2
+      }
+    ]
+  }
+}

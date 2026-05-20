@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_EinvoiceDispatchShi_S'
+define service ZUI_EINVOICEDISPATCHSHI {
+  expose ZI_EINVOICEDISPATCHSHI_S as EinvoiceDispatchAll;
+  expose ZI_EINVOICEDISPATCHSHI as EinvoiceDispatchShi;
+}

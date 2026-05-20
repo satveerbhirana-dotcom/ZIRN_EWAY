@@ -1,0 +1,57 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'MaterialDescription', 
+    typeNamePlural: 'MaterialDescriptions', 
+    title: {
+      type: #STANDARD, 
+      label: 'Material Description TMG', 
+      value: 'Material'
+    }
+  }
+}
+annotate view ZI_MaterialDescription with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_MaterialDescription', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'Material Description TMG', 
+    position: 1 
+  } ]
+  Material;
+  
+  @UI.identification: [ {
+    position: 2 
+  } ]
+  @UI.lineItem: [ {
+    position: 2 
+  } ]
+  Matdes;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'Material Type'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'Material Type'
+  } ]
+  Materialtype;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'Customer Material Description'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'Customer Material Description'
+  } ]
+  Customermaterialdec;
+}

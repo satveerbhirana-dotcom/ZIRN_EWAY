@@ -1,0 +1,79 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'EInvoicePortMasterT', 
+    typeNamePlural: 'EInvoicePortMasterTs', 
+    title: {
+      type: #STANDARD, 
+      label: 'E-Invoice Port Master Table', 
+      value: 'Portcode'
+    }
+  }
+}
+annotate view ZI_EInvoicePortMasterT with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'ZI_EInvoicePortMasterT', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'E-Invoice Port Master Table', 
+    position: 1 
+  } ]
+  Portcode;
+  
+  @UI.identification: [ {
+    position: 2 , 
+    label: 'Port Name'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 , 
+    label: 'Port Name'
+  } ]
+  Prtnm;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'Country/Region Key'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'Country/Region Key'
+  } ]
+  Country;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'Port Pincode'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'Port Pincode'
+  } ]
+  Portpin;
+  
+  @UI.identification: [ {
+    position: 5 , 
+    label: 'Port City'
+  } ]
+  @UI.lineItem: [ {
+    position: 5 , 
+    label: 'Port City'
+  } ]
+  Portcity;
+  
+  @UI.identification: [ {
+    position: 6 , 
+    label: 'Port State'
+  } ]
+  @UI.lineItem: [ {
+    position: 6 , 
+    label: 'Port State'
+  } ]
+  Portstate;
+}

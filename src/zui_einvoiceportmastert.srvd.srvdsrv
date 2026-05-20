@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_EInvoicePortMasterT_S'
+define service ZUI_EINVOICEPORTMASTERT {
+  expose ZI_EINVOICEPORTMASTERT_S as EInvoicePortMastAll;
+  expose ZI_EINVOICEPORTMASTERT as EInvoicePortMasterT;
+}

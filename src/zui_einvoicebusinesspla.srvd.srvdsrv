@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'ZI_EinvoiceBusinessPla_S'
+define service ZUI_EINVOICEBUSINESSPLA {
+  expose ZI_EINVOICEBUSINESSPLA_S as EinvoiceBusinessAll;
+  expose ZI_EINVOICEBUSINESSPLA as EinvoiceBusinessPla;
+}
